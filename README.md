@@ -26,4 +26,6 @@ Settings > Apps > Installed apps > **Wallpaper Engine Helper** > Uninstall. Its 
 
 ## Support
 
+[Setup guide](SETUP.md)
+
 https://qaemdev.com
