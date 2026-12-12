@@ -1,5 +1,7 @@
 # Set up Wallpaper Engine Connect with the Wallpaper Engine Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/wallpaper-engine-connect-setup](https://qaemdev.com/guides/wallpaper-engine-connect-setup)**.
+
 Wallpaper Engine Connect puts your Wallpaper Engine library on the XENEON EDGE: browse every wallpaper with its preview, see what plays on each monitor, and change it with a tap. The widget needs the Wallpaper Engine Helper, a free app for your PC. It reads your library and runs Wallpaper Engine's own commands for the widget. It never changes Wallpaper Engine's files.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.
