@@ -1,6 +1,6 @@
 # Set up Wallpaper Engine Connect with the Wallpaper Engine Helper
 
-> The latest version of this guide is at **[qaemdev.com/guides/wallpaper-engine-connect-setup](https://qaemdev.com/guides/wallpaper-engine-connect-setup)**.
+> There is also a guide on our site: **[requostore.com/guides/wallpaper-engine-widget-setup](https://requostore.com/guides/wallpaper-engine-widget-setup)**.
 
 Wallpaper Engine Connect puts your Wallpaper Engine library on the XENEON EDGE: browse every wallpaper with its preview, see what plays on each monitor, and change it with a tap. The widget needs the Wallpaper Engine Helper, a free app for your PC. It reads your library and runs Wallpaper Engine's own commands for the widget. It never changes Wallpaper Engine's files.
 
@@ -12,7 +12,7 @@ Widgets you imported before the helpers came out may still say **Qaem Hub** in t
 >
 > - **A CORSAIR XENEON EDGE with iCUE 5.45 or newer, on Windows.**
 > - **Wallpaper Engine** from Steam, on this PC.
-> - **The Wallpaper Engine Helper**, QaemDev's free helper app. Step 1 installs it.
+> - **The Wallpaper Engine Helper**, Requo's free helper app. Step 1 installs it.
 
 ## Step 1: Install the Wallpaper Engine Helper
 
@@ -38,7 +38,7 @@ If you used Wallpaper Engine Connect before, your settings carry over: they live
 
 Drag **Wallpaper Engine Connect** onto a screen area of your EDGE. In the widget's settings beside the layout, pick a **Widget type**: **Everything**, **Library**, **Now showing** or **Controls**.
 
-Add the widget more than once to give each copy its own job. Each copy has its own settings, including text size and colours, and can follow one monitor. Favorites are shared.
+Add the widget more than once to give each copy its own job. Each copy has its own settings, including text size and colors, and can follow one monitor. Favorites are shared.
 
 ## Step 4: Let iCUE reach the helper
 
@@ -73,6 +73,10 @@ Your Wallpaper Engine Helper is older than the widget. Download the newest insta
 ### "Wallpaper Engine isn't running."
 
 Start Wallpaper Engine from Steam, or from the widget.
+
+### A monitor is gray and can't be picked
+
+Install helper 1.1.1 or newer from [Releases](https://github.com/QaemAlManasif/wallpaper-engine-helper/releases/latest). If a monitor is still gray, open Wallpaper Engine and apply a wallpaper to that monitor once. **Wallpaper Engine Helper** in the Start menu also says what is wrong.
 
 ### "Wallpaper Engine isn't installed"
 

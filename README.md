@@ -16,7 +16,7 @@ Windows may say "Windows protected your PC", because the installer isn't code-si
 
 - Installs into `%LOCALAPPDATA%\QaemDev\Wallpaper Engine Helper`.
 - Runs in the background and starts with Windows. It has no window and no tray icon: open **Wallpaper Engine Helper** from the Start menu to see whether it's running, or quit it.
-- Listens only on this PC, on `127.0.0.1:57100`, which it shares with the other QaemDev helpers. Only widgets running in iCUE or Spacedash may connect; web pages can't. Nothing is reachable from the network.
+- Listens only on this PC, on `127.0.0.1:57100`, which it shares with the other Requo helpers. Only widgets running in iCUE or Spacedash may connect; web pages can't. Nothing is reachable from the network.
 - Keeps its data in `%LOCALAPPDATA%\QaemHub\data\wallpaper-engine`, the folder Qaem Hub used, so your settings carry over.
 - Downloads nothing and updates nothing by itself. New versions are published here as releases.
 
@@ -26,8 +26,8 @@ Settings > Apps > Installed apps > **Wallpaper Engine Helper** > Uninstall. Its 
 
 ## Support
 
-- **Setup guide:** [qaemdev.com/guides/wallpaper-engine-connect-setup](https://qaemdev.com/guides/wallpaper-engine-connect-setup)
-- **Product page:** [qaemdev.com/products/wallpaper-engine-connect](https://qaemdev.com/products/wallpaper-engine-connect)
-- **Help:** [qaemdev.com/support](https://qaemdev.com/support)
+- **Guide:** [requostore.com/guides/wallpaper-engine-widget-setup](https://requostore.com/guides/wallpaper-engine-widget-setup)
+- **Product page:** [requostore.com/p/wallpaper-engine-connect](https://requostore.com/p/wallpaper-engine-connect)
+- **Help:** [requostore.com/help](https://requostore.com/help)
 
-A copy of the setup guide is also in [SETUP.md](SETUP.md).
+The full setup guide is in [SETUP.md](SETUP.md).
