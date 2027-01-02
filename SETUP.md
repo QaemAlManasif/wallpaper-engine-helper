@@ -58,6 +58,10 @@ If Wallpaper Engine isn't running, the widget says so and can start it for you.
 
 ## Troubleshooting
 
+### Another program uses the helper's port
+
+On some PCs another program holds port 57100, for example ASUS GlideX. Install Wallpaper Engine Helper 1.1.2 or newer and Wallpaper Engine Connect 1.0.1 or newer: the helper then takes port 47110 or 41110, and the widget finds it there. While updating, iCUE lists three localhost addresses. Leave them on: they are the helper on your own PC.
+
 ### "Qaem Hub isn't running"
 
 The Wallpaper Engine Helper isn't running. Open **Wallpaper Engine Helper** from the Start menu to start it. If it isn't installed, install it as in Step 1.
@@ -73,10 +77,6 @@ Your Wallpaper Engine Helper is older than the widget. Download the newest insta
 ### "Wallpaper Engine isn't running."
 
 Start Wallpaper Engine from Steam, or from the widget.
-
-### A monitor is gray and can't be picked
-
-Install helper 1.1.1 or newer from [Releases](https://github.com/QaemAlManasif/wallpaper-engine-helper/releases/latest). If a monitor is still gray, open Wallpaper Engine and apply a wallpaper to that monitor once. **Wallpaper Engine Helper** in the Start menu also says what is wrong.
 
 ### "Wallpaper Engine isn't installed"
 

@@ -16,7 +16,7 @@ Windows may say "Windows protected your PC", because the installer isn't code-si
 
 - Installs into `%LOCALAPPDATA%\QaemDev\Wallpaper Engine Helper`.
 - Runs in the background and starts with Windows. It has no window and no tray icon: open **Wallpaper Engine Helper** from the Start menu to see whether it's running, or quit it.
-- Listens only on this PC, on `127.0.0.1:57100`, which it shares with the other Requo helpers. Only widgets running in iCUE or Spacedash may connect; web pages can't. Nothing is reachable from the network.
+- Listens only on this PC, on `127.0.0.1:57100`, which it shares with the other Requo helpers. If another program holds that port (ASUS GlideX does), it uses `47110`, then `41110`, and up-to-date widgets find it there. Only widgets running in iCUE or Spacedash may connect; web pages can't. Nothing is reachable from the network.
 - Keeps its data in `%LOCALAPPDATA%\QaemHub\data\wallpaper-engine`, the folder Qaem Hub used, so your settings carry over.
 - Downloads nothing and updates nothing by itself. New versions are published here as releases.
 
